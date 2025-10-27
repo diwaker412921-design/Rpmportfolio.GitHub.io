@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rudra Pratap Maurya — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1724; --glass:rgba(255,255,255,0.03);
+      --accent:#7dd3fc; --muted:#9aa4b2; --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%; margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial; background:linear-gradient(180deg,#020617 0%, #071026 60%); color:#e6eef6; -webkit-font-smoothing:antialiased;}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:36px;}
+    header{position:fixed; left:0; right:0; top:16px; display:flex; justify-content:center; pointer-events:none; z-index:60}
+    nav{background:transparent; padding:6px 12px; border-radius:999px; display:flex; gap:10px; pointer-events:auto}
+    nav a{color:rgba(230,238,246,0.8); text-decoration:none; font-weight:600; padding:8px 12px; border-radius:10px; font-size:13px;}
+    nav a:hover{background:rgba(255,255,255,0.03)}
+    .hero{min-height:85vh; display:flex; align-items:center; gap:28px; padding-top:28px}
+    .left{flex:1}
+    .right{width:260px; display:flex; align-items:center; justify-content:center}
+    .logo{
+      width:220px; height:220px; border-radius:28px;
+      background:linear-gradient(135deg,var(--accent), rgba(125,211,252,0.12));
+      display:flex; align-items:center; justify-content:center; font-weight:800; font-size:64px; color:#042033; box-shadow:0 10px 30px rgba(2,6,23,0.6);
+    }
+    h1{font-size:42px; margin:0 0 10px 0}
+    .lead{color:var(--muted); margin:0 0 18px 0; font-size:16px}
+    .cta{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{background:linear-gradient(90deg,#0ea5a9,#60a5fa); color:#042433; border:none; padding:10px 14px; border-radius:12px; font-weight:700; cursor:pointer; text-decoration:none}
+    .ghost{border:1px solid rgba(255,255,255,0.06); padding:10px 14px; border-radius:12px; color:var(--muted); text-decoration:none; font-weight:600}
+    section{margin-top:36px; padding:28px; border-radius:14px; background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.02)}
+    .cols{display:grid; grid-template-columns:1fr 360px; gap:24px}
+    @media (max-width:960px){ .cols{grid-template-columns:1fr} .right{display:none} .logo{width:180px;height:180px;font-size:52px} h1{font-size:30px} }
+    .skills{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+    .pill{padding:8px 10px; border-radius:999px; background:rgba(255,255,255,0.03); color:var(--muted); font-weight:600; font-size:13px}
+    .projects-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:12px}
+    @media (max-width:760px){ .projects-grid{grid-template-columns:1fr} }
+    .card{padding:14px; background:rgba(255,255,255,0.02); border-radius:10px; border:1px solid rgba(255,255,255,0.02)}
+    .card h4{margin:0 0 6px 0}
+    .meta{color:var(--muted); font-size:13px}
+    footer{margin-top:18px; text-align:center; color:var(--muted); font-size:13px}
+    /* smooth animation */
+    .fade-up{opacity:0; transform:translateY(12px); transition:all 560ms cubic-bezier(.2,.9,.2,1)}
+    .visible{opacity:1; transform:none}
+    /* small contact list */
+    .contact-list{display:flex; flex-direction:column; gap:8px; margin-top:12px}
+    .contact-item{display:flex; gap:8px; align-items:center; color:var(--muted); font-weight:600}
+    .small{font-size:13px; color:var(--muted)}
+    /* subtle divider */
+    .divider{height:1px; background:rgba(255,255,255,0.02); margin:18px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <nav role="navigation" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div class="left">
+        <div class="fade-up" style="transition-delay:80ms">
+          <h1>Hi, I’m <strong>Rudra Pratap Maurya</strong> — <span style="color:var(--accent)">Web & AI</span> builder</h1>
+          <p class="lead">Class 11 (PCM) • Basti district, Uttar Pradesh — I build lightweight websites, Telegram bots, and AI-driven tools. Completed YIIC 5.0 challenge series.</p>
+          <div class="cta">
+            <a class="btn" href="mailto:rudrapmaurya2007@gmail.com">Email me</a>
+            <a class="ghost" href="#projects">See my work</a>
+            <a class="ghost" href="/Rudra_Pratap_Maurya_Portfolio.pdf" target="_blank">Download PDF</a>
+          </div>
+        </div>
+
+        <div class="divider" style="margin-top:22px"></div>
+
+        <div class="cols" style="margin-top:18px">
+          <div>
+            <section id="about" class="fade-up" style="transition-delay:140ms">
+              <h3>About</h3>
+              <p class="meta">Hi — I'm Rudra, a Class 11 student (PCM) focused on web development and AI integration. I learned practical full-stack workflows and completed multiple challenge-based projects during YIIC 5.0. I enjoy building projects that are simple, fast and useful.</p>
+            </section>
+
+            <section id="projects" class="fade-up" style="transition-delay:200ms; margin-top:18px">
+              <h3>Projects</h3>
+              <div class="projects-grid">
+                <div class="card">
+                  <h4>AI Telegram Bot</h4>
+                  <div class="meta">Telegram API · AI scripting</div>
+                  <p class="small" style="margin-top:8px">A bot that answers user queries and automates tasks. <a href="https://t.me/Notdynamicbot" style="color:var(--accent)" target="_blank">Live demo</a></p>
+                </div>
+
+                <div class="card">
+                  <h4>AI HeyGen Project</h4>
+                  <div class="meta">HeyGen · media integration</div>
+                  <p class="small" style="margin-top:8px">Generative video and interactive content for YIIC showcases. <a href="https://www.linkedin.com/posts/rudra-pratap-maurya-82a63b378_ai-heygen-yiicproject-activity-7381555980930801664-ryRn" style="color:var(--accent)" target="_blank">LinkedIn</a></p>
+                </div>
+
+                <div class="card">
+                  <h4>Website Builds</h4>
+                  <div class="meta">HTML · CSS · JS</div>
+                  <p class="small" style="margin-top:8px">Several static websites created during YIIC with responsive design and clean UI. Share links and I’ll add them here.</p>
+                </div>
+
+                <div class="card">
+                  <h4>More to add…</h4>
+                  <div class="meta">Open to collaborations</div>
+                  <p class="small" style="margin-top:8px">Want a custom project? I’m available to collaborate on web/AI tasks.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <aside>
+            <section id="skills" class="fade-up" style="transition-delay:260ms">
+              <h3>Skills</h3>
+              <div class="skills" aria-hidden="false">
+                <span class="pill">HTML & CSS</span>
+                <span class="pill">Responsive Design</span>
+                <span class="pill">Telegram API</span>
+                <span class="pill">AI Integration</span>
+                <span class="pill">Debugging</span>
+              </div>
+
+              <div style="margin-top:10px">
+                <h4 style="margin:0 0 6px 0">Contact</h4>
+                <div class="contact-list">
+                  <div class="contact-item">📞 9369952295</div>
+                  <div class="contact-item">✉️ <a href="mailto:rudrapmaurya2007@gmail.com" style="color:var(--accent); text-decoration:none">rudrapmaurya2007@gmail.com</a></div>
+                  <div class="contact-item">🔗 <a href="https://www.linkedin.com/in/rudra-pratap-maurya-82a63b378" target="_blank" style="color:var(--accent); text-decoration:none">LinkedIn</a></div>
+                  <div class="contact-item">📍 Basti district, Uttar Pradesh</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="fade-up" style="transition-delay:320ms; margin-top:16px">
+              <h4>Availability</h4>
+              <p class="small">Open to internships, collabs and mentorship opportunities related to web development and AI projects.</p>
+            </section>
+          </aside>
+        </div>
+      </div>
+
+      <div class="right">
+        <!-- RPM logo block -->
+        <div class="logo" aria-hidden="true">RPM</div>
+      </div>
+    </section>
+
+    <footer id="contact" class="fade-up" style="transition-delay:380ms;">
+      <p class="small">© Rudra Pratap Maurya — Built with care. • <a href="mailto:rudrapmaurya2007@gmail.com" style="color:var(--accent)">Get in touch</a></p>
+    </footer>
+  </main>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+
+    // simple reveal on scroll
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting) e.target.classList.add('visible');
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
